@@ -1,0 +1,7 @@
+gradio
+langdetect
+deep-translator
+textblob
+speechrecognition
+openai-whisper
+pyttsx3
